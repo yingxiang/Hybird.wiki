@@ -1,4 +1,4 @@
-一、如何创建一个工程helloworld
+一、[如何创建一个工程helloworld](https://github.com/yingxiang/Hybird/wiki/如何创建一个工程helloworld)
 
 二、创建app模板
 
